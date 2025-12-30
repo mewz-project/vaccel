@@ -23,6 +23,7 @@ vaccel_public_headers = files([
   'vaccel/ops/tf.h',
   'vaccel/ops/tflite.h',
   'vaccel/ops/torch.h',
+  'vaccel/ops/wasi_nn.h',
   'vaccel/plugin.h',
   'vaccel/prof.h',
   'vaccel/resource.h',

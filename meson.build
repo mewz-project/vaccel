@@ -62,6 +62,7 @@ summary({
   'Build the exec plugin': opt_plugin_exec.enabled(),
   'Build the no-op debugging plugin': opt_plugin_noop.enabled(),
   'Build the mbench plugin': opt_plugin_mbench.enabled(),
+  'Build the wasi_nn plugin': opt_plugin_wasi_nn.enabled(),
   'Build the examples': opt_examples.enabled(),
   'Enable testing': opt_tests.enabled(),
   },
@@ -76,6 +77,7 @@ meson.add_dist_script(
   '-a', 'plugin-exec=' + (opt_plugin_exec.enabled() ? 'enabled' : 'disabled'),
   '-a', 'plugin-noop=' + (opt_plugin_noop.enabled() ? 'enabled' : 'disabled'),
   '-a', 'plugin-mbench=' + (opt_plugin_mbench.enabled() ? 'enabled' : 'disabled'),
+  '-a', 'plugin-wasi_nn=' + (opt_plugin_wasi_nn.enabled() ? 'enabled' : 'disabled'),
   '-a', 'examples=' + (opt_examples.enabled() ? 'enabled' : 'disabled'),
   '-a', 'tests=' + (opt_tests.enabled() ? 'enabled' : 'disabled'))
 

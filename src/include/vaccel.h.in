@@ -25,6 +25,7 @@
 #include "vaccel/ops/tf.h"
 #include "vaccel/ops/tflite.h"
 #include "vaccel/ops/torch.h"
+#include "vaccel/ops/wasi_nn.h"
 #include "vaccel/plugin.h"
 #include "vaccel/prof.h"
 #include "vaccel/resource.h"

@@ -13,6 +13,7 @@
 #include "op.h"
 #include "opencv.h"
 #include "session.h"
+#include "wasi_nn.h"
 #include <stdint.h>
 
 typedef int (*unpack_func_t)(struct vaccel_session *sess,
@@ -35,6 +36,7 @@ static unpack_func_t callbacks[VACCEL_OP_MAX] = {
 	[VACCEL_OP_FPGA_VECTORADD] = vaccel_fpga_vadd_unpack,
 	[VACCEL_OP_EXEC_WITH_RESOURCE] = vaccel_exec_with_res_unpack,
 	[VACCEL_OP_OPENCV] = vaccel_opencv_unpack,
+	[VACCEL_OP_WASI_NN_LOAD] = vaccel_wasi_nn_load_unpack,
 };
 
 int vaccel_genop(struct vaccel_session *sess, struct vaccel_arg *read,
