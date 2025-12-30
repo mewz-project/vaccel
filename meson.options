@@ -13,6 +13,11 @@ option('plugin-mbench',
   value : 'auto',
   description : 'Build the mbench plugin')
 
+option('plugin-wasi_nn',
+  type : 'feature',
+  value : 'auto',
+  description : 'Build the wasi_nn plugin')
+
 option('plugins',
   type : 'feature',
   value : 'disabled',

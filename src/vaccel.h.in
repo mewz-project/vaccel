@@ -26,6 +26,7 @@
 #include "ops/tf.h"
 #include "ops/tflite.h"
 #include "ops/torch.h"
+#include "ops/wasi_nn.h"
 #include "plugin.h"
 #include "prof.h"
 #include "resource.h"

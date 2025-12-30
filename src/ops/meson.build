@@ -10,6 +10,7 @@ vaccel_headers += files([
   'tf.h',
   'tflite.h',
   'torch.h',
+  'wasi_nn.h',
 ])
 
 vaccel_sources += files([
@@ -24,4 +25,5 @@ vaccel_sources += files([
   'tf.c',
   'tflite.c',
   'torch.c',
+  'wasi_nn.c',
 ])
